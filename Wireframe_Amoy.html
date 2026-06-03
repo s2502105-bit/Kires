@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.container-main {
+display: flex;
+}
+
+.container-nav {
+display: flex;
+flex-direction: column;
+margin: 20px;
+width: 100vw;
+gap: 10px;
+}
+
+.content {
+background-color: aqua;
+height: 100vh;
+width: 100vw;
+}
+
+#sidebar {
+display: flex;
+align-items: center;
+width: 200px;
+height: 100vh;
+background-color: rgb(56, 56, 56);
+}
+
+#first-row {
+display: flex;
+justify-content: center;
+gap: 30px;
+padding-top: 30px;
+width: 100%;
+height: 50vh;
+background-color: rgb(148, 148, 148);
+}
+
+#second-row {
+display: flex;
+justify-content: center;
+}
+
+#box1, #box2 {
+flex-direction: column;
+}
+
+#box1 {
+background-color: violet;
+width: 160px;
+height: 160px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+#box2 {
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: yellow;
+width: 160px;
+height: 160px;
+}
+
+#box3 {
+display: flex;
+justify-content: center;
+align-items: center;
+background-repeat: no-repeat;
+width: 90vw;
+height: 90vh;
+}
+
+#box1 #img, #box2 #img {
+margin-top: 20px;
+width: 100px;
+height: 100px;
+background-image: url("dog.png");
+}
+</style>
+</head>
+<body>
+<div class="container-main">
+<div id="sidebar">
+<div class="container-nav">
+<button>Home</button>
+<button>Profile</button>
+<button>Projects</button>
+<button>Contact Us</button>
+</div>
+</div>
+
+<div id="content">
+<div id="first-row">
+<div id="box1">
+<div id="img"></div>
+<span>KuroSaki</span>
+</div>
+
+<div id="box2">
+<div id="img"></div>
+<span>Ichigo</span>
+</div>
+</div>
+
+<div id="second-row">
+<img src="https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/0
+8/10-times-ichigo-kurosaki-proved-he-s-the-most-inconsistent-shonen-a
+nime-protagonist.jpg?w=1600&h=900&fit=crop" />
+</div>
+</div>
+</div>
+</body> 
+</html>
